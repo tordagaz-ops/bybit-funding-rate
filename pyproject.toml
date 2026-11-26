@@ -32,6 +32,11 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
 
+[project.urls]
+Homepage = "https://github.com/tordagaz-ops/bybit-funding-rate"
+Repository = "https://github.com/tordagaz-ops/bybit-funding-rate"
+Issues = "https://github.com/tordagaz-ops/bybit-funding-rate/issues"
+
 [project.scripts]
 bybit-funding-rate = "mcp_bybit_funding.server:main"
 

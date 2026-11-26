@@ -102,13 +102,13 @@ npx -y @smithery/cli@latest install bybit-funding-rate --client claude
 ### `uvx` (одна команда, без клонирования)
 
 ```bash
-uvx --from git+https://github.com/<your-user>/bybit-funding-rate mcp-bybit-funding-rate
+uvx --from git+https://github.com/<tordagaz-ops>/bybit-funding-rate mcp-bybit-funding-rate
 ```
 
 ### pip
 
 ```bash
-pip install git+https://github.com/<your-user>/bybit-funding-rate
+pip install git+https://github.com/<tordagaz-ops>/bybit-funding-rate
 bybit-funding-rate
 ```
 
