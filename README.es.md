@@ -92,13 +92,11 @@ Códigos de error: `empty_symbol`, `invalid_symbol`, `symbol_not_found`,
 
 ## Instalación
 
-### Smithery (alojado, no hay que instalar nada)
+### Dónde está publicado
 
-Publica el servidor o usa la instancia alojada y conecta tu cliente:
-
-```bash
-npx -y @smithery/cli@latest install bybit-funding-rate --client claude
-```
+- [Glama](https://glama.ai/mcp/servers/tordagaz-ops/bybit-funding-rate) — indexado, con su propia página.
+- Smithery y MCPize — todavía no está publicado. La línea `npx @smithery/cli` aparecerá aquí
+  en cuanto lo esté; mientras tanto use los comandos de abajo.
 
 ### `uvx` (un comando, sin clonar)
 
