@@ -11,7 +11,7 @@ import pytest
 
 from .mcp_stdio import StdioServer
 
-pytestmark = pytest.mark.e2e
+pytestmark = [pytest.mark.e2e, pytest.mark.live]
 
 EXPECTED_TOOLS = {"get_funding_rate", "get_top_funding_rates", "compare_funding_rates"}
 
