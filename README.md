@@ -2,6 +2,7 @@
 
 [![MCP](https://img.shields.io/badge/MCP-compatible-4B32C3)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![ci](https://github.com/tordagaz-ops/bybit-funding-rate/actions/workflows/ci.yml/badge.svg)](https://github.com/tordagaz-ops/bybit-funding-rate/actions/workflows/ci.yml)
 
 An MCP server that gives any AI agent **Bybit perpetual funding rates**: the live
 rate for one symbol, the annualised yield it implies, a market-wide scan for the

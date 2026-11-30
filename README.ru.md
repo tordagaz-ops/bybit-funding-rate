@@ -2,6 +2,7 @@
 
 [![MCP](https://img.shields.io/badge/MCP-compatible-4B32C3)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![ci](https://github.com/tordagaz-ops/bybit-funding-rate/actions/workflows/ci.yml/badge.svg)](https://github.com/tordagaz-ops/bybit-funding-rate/actions/workflows/ci.yml)
 
 MCP-сервер, который даёт любому AI-агенту **ставки финансирования (funding rate)
 бессрочных фьючерсов Bybit**: текущую ставку по символу, годовую доходность,
