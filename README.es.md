@@ -103,13 +103,13 @@ npx -y @smithery/cli@latest install bybit-funding-rate --client claude
 ### `uvx` (un comando, sin clonar)
 
 ```bash
-uvx --from git+https://github.com/<tordagaz-ops>/bybit-funding-rate mcp-bybit-funding-rate
+uvx --from git+https://github.com/tordagaz-ops/bybit-funding-rate mcp-bybit-funding-rate
 ```
 
 ### pip
 
 ```bash
-pip install git+https://github.com/<tordagaz-ops>/bybit-funding-rate
+pip install git+https://github.com/tordagaz-ops/bybit-funding-rate
 bybit-funding-rate
 ```
 
@@ -228,6 +228,15 @@ donación -- llega directamente al desarrollador, sin plataforma de por medio.
 
 Nada en el código depende de las donaciones: sin telemetría, sin comprobación de
 licencia, sin demo que caduque. Todo el código está bajo licencia MIT.
+
+## Relacionado
+
+El mismo mercado, con más alcance: **[FundingScope](https://fundingscope.45.15.176.8.nip.io/tools)** es un servidor MCP alojado para
+la otra mitad de la imagen — diferenciales de financiación entre exchanges ordenados por
+rentabilidad anualizada, base del perpetuo frente al spot, interés abierto, deslizamiento VWAP
+sobre el libro real para un nocional dado, seguridad de tokens y tasas del Banco de Rusia, todo
+en un solo endpoint con clave de prueba gratuita. Este servidor sigue siendo gratuito,
+autónomo y sin clave; aquel es para cuando una sola llamada debe responder la pregunta completa.
 
 ## Licencia
 
